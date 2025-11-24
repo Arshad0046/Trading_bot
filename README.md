@@ -1,4 +1,4 @@
-# Binance Trading Bot - Junior Python Developer Assignment
+# Binance Trading Bot
 
 ## Project Overview
 A professional Python trading bot for Binance Spot Testnet implementing market and limit orders with comprehensive error handling, logging, and user-friendly CLI interface.
