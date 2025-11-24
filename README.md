@@ -34,4 +34,4 @@ A professional Python trading bot for Binance Spot Testnet implementing market a
 - **API Integration** - Proper Binance API usage with testnet support
 - **User Experience** - Intuitive CLI with helpful prompts and formatted output
 
-## File Structure
+
