@@ -1,0 +1,39 @@
+2025-11-24 13:34:18,400 - SpotTradingBot - INFO - Time synchronization successful
+2025-11-24 13:34:18,401 - SpotTradingBot - INFO - Spot Trading bot initialized successfully
+2025-11-24 13:34:18,402 - SpotTradingBot - INFO - Using testnet: True
+2025-11-24 13:34:18,767 - SpotTradingBot - ERROR - Error getting account balance: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2025-11-24 13:34:48,803 - SpotTradingBot - ERROR - Error getting current price: APIError(code=-1121): Invalid symbol.
+2025-11-24 13:35:40,042 - SpotTradingBot - INFO - Time synchronization successful
+2025-11-24 13:35:40,042 - SpotTradingBot - INFO - Spot Trading bot initialized successfully
+2025-11-24 13:35:40,042 - SpotTradingBot - INFO - Using testnet: True
+2025-11-24 13:35:40,475 - SpotTradingBot - ERROR - Error getting account balance: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2025-11-24 13:35:46,006 - SpotTradingBot - INFO - Placing market order: BUY 0.001 BTCUSDT
+2025-11-24 13:35:47,223 - SpotTradingBot - WARNING - Timestamp error, retrying...
+2025-11-24 13:35:48,587 - SpotTradingBot - ERROR - Binance API error: Timestamp for this request was 1000ms ahead of the server's time.
+2025-11-24 13:38:56,282 - TradingBot - INFO - Time synchronized successfully
+2025-11-24 13:38:56,283 - TradingBot - INFO - Trading bot initialized successfully
+2025-11-24 13:38:56,285 - TradingBot - INFO - Using testnet: True
+2025-11-24 13:38:56,651 - TradingBot - WARNING - Timestamp error, retrying... (Attempt 1)
+2025-11-24 13:38:58,007 - TradingBot - INFO - Time synchronized successfully
+2025-11-24 13:38:58,366 - TradingBot - WARNING - Timestamp error, retrying... (Attempt 2)
+2025-11-24 13:38:59,773 - TradingBot - INFO - Time synchronized successfully
+2025-11-24 13:38:59,919 - TradingBot - ERROR - Error getting account balance: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2025-11-24 13:39:08,556 - TradingBot - INFO - Placing market order: BUY 0.001 BTCUSDT
+2025-11-24 13:39:09,575 - TradingBot - WARNING - Timestamp error, retrying... (Attempt 1)
+2025-11-24 13:39:10,930 - TradingBot - INFO - Time synchronized successfully
+2025-11-24 13:39:11,371 - TradingBot - WARNING - Timestamp error, retrying... (Attempt 2)
+2025-11-24 13:39:12,512 - TradingBot - INFO - Time synchronized successfully
+2025-11-24 13:39:12,872 - TradingBot - ERROR - Binance API error: Timestamp for this request was 1000ms ahead of the server's time.
+2025-11-24 13:42:03,127 - TradingBot - INFO - Trading bot initialized successfully
+2025-11-24 13:42:03,128 - TradingBot - INFO - Using testnet: True
+2025-11-24 13:42:03,266 - TradingBot - WARNING - Could not fetch balances: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2025-11-24 13:42:18,067 - TradingBot - INFO - Placing market order: BUY 0.001 BTCUSDT
+2025-11-24 13:42:18,362 - TradingBot - WARNING - Timestamp issue detected - this is common in testnet
+2025-11-24 13:42:18,362 - TradingBot - INFO - Using mock order for demonstration purposes
+2025-11-24 13:42:38,569 - TradingBot - INFO - Trading bot initialized successfully
+2025-11-24 13:42:38,570 - TradingBot - INFO - Using testnet: True
+2025-11-24 13:42:38,715 - TradingBot - WARNING - Could not fetch balances: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2025-11-24 13:43:08,638 - TradingBot - INFO - Placing limit order: SELL 0.001 BTCUSDT @ 90000.0
+2025-11-24 13:43:09,231 - TradingBot - INFO - Current market price: 86891.99
+2025-11-24 13:43:09,596 - TradingBot - WARNING - Timestamp issue detected - this is common in testnet
+2025-11-24 13:43:09,597 - TradingBot - INFO - Using mock order for demonstration purposes
