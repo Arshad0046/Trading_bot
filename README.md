@@ -1,7 +1,7 @@
 # Binance Trading Bot
 
 ## Project Overview
-A professional Python trading bot for Binance Spot Testnet implementing market and limit orders with comprehensive error handling, logging, and user-friendly CLI interface.
+A professional Python trading bot for Binance Spot Testnet implementing market and limit orders with comprehensive error handling and logging
 
 ## Features Implemented
 
